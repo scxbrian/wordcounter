@@ -1,0 +1,4 @@
+Word CounterA lightweight command-line interface (CLI) tool built in Python that reads a specified text file and calculates the total number of words it contains.  FeaturesWord Calculation: Reads the entire file content and returns an accurate total word count.  Robust Error Handling: Safely handles cases where the specified file is missing with a clear error message.  Encoding Support: Automatically reads files using utf-8 encoding for broad character compatibility.  Catch-All Exception Handling: Gracefully catches unexpected system or runtime errors without crashing.  PrerequisitesPython 3.x installed on your system.How to RunOpen your terminal or command prompt and navigate to the project directory.Run the script:Bashpython word_counter.py
+Usage ExamplePlaintext--- Word Counter ---
+Enter the name or path of the text file: sample.txt
+The file 'sample.txt' contains 142 words.
